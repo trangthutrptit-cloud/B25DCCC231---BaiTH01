@@ -1,0 +1,65 @@
+/* Định nghĩa biến màu cho chế độ Light (Mặc định) */
+:root {
+  --bg-main: #f8fafc;
+  --text-main: #1e293b;
+  --text-desc: #64748b;
+  --bg-header: rgba(255, 255, 255, 0.8);
+  --bg-card: #ffffff;
+  --bg-section-alt: #f1f5f980;
+  --bg-input: #f8fafc;
+  --bg-tag: #f1f5f9;
+}
+
+/* Định nghĩa biến màu cho chế độ Dark */
+.dark {
+  --bg-main: #0f172a;
+  --text-main: #f1f5f9;
+  --text-desc: #94a3b8;
+  --bg-header: rgba(15, 23, 42, 0.8);
+  --bg-card: #1e293b;
+  --bg-section-alt: rgba(30, 41, 59, 0.5);
+  --bg-input: #0f172a;
+  --bg-tag: #334155;
+}
+
+/* Áp dụng biến vào các class giao diện */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.header-bg { background-color: var(--bg-header); }
+.mobile-menu-bg { background-color: var(--bg-card); }
+.card-bg { background-color: var(--bg-card); }
+.section-alt { background-color: var(--bg-section-alt); }
+.footer-bg { background-color: var(--bg-card); }
+.input-bg { background-color: var(--bg-input); color: var(--text-main); }
+.tag-bg { background-color: var(--bg-tag); color: var(--text-desc); }
+.text-desc { color: var(--text-desc); }
+
+.nav-link { color: var(--text-main); }
+.nav-link:hover { color: #2563eb; }
+
+.dark-hover:hover { background-color: #334155 !important; }
+.btn-outline { border-color: var(--text-desc); color: var(--text-main); }
+.btn-outline:hover { background-color: var(--bg-section-alt); }
+
+/* Scroll behavior & Reveal */
+html {
+  scroll-behavior: smooth;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
